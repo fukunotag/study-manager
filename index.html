@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f6fb">
+  <meta name="description" content="Personal Study Management App">
+  <title>STUDY MANAGER</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <a class="brand" href="#" aria-label="STUDY MANAGER ホーム">
+        <span class="brand-mark">S</span>
+        <span class="brand-name">STUDY MANAGER</span>
+      </a>
+      <button class="icon-button lock-button" id="lock-button" type="button" aria-label="画面をロック" title="画面をロック">🔒</button>
+    </header>
+
+    <section class="status-panel" aria-label="現在の状況">
+      <div class="date-clock">
+        <div>
+          <p class="eyebrow">TODAY</p>
+          <p class="today-date" id="today-date">----</p>
+        </div>
+        <div class="flip-clock" id="clock" aria-label="現在時刻">--:--</div>
+      </div>
+      <div class="timer-status">
+        <div class="status-item">
+          <span class="status-dot study-dot"></span>
+          <div>
+            <p class="status-label">通常タイマー</p>
+            <p class="status-value" id="normal-timer-status">停止中</p>
+          </div>
+        </div>
+        <div class="status-divider"></div>
+        <div class="status-item">
+          <span class="status-dot pomo-dot"></span>
+          <div>
+            <p class="status-label">ポモドーロ</p>
+            <p class="status-value" id="pomodoro-status">未開始</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="main-content" id="main-content" tabindex="-1">
+      <section class="welcome-card">
+        <p class="eyebrow">YOUR STUDY SPACE</p>
+        <h1 id="page-title">ホーム</h1>
+        <p class="welcome-text">日々の学習を、ここから整えていこう。</p>
+      </section>
+      <section class="placeholder-grid" aria-label="ホーム概要">
+        <article class="placeholder-card">
+          <span class="card-label">今週の学習時間</span>
+          <strong>--時間 --分</strong>
+          <span class="card-note">学習記録を始めると表示されます</span>
+        </article>
+        <article class="placeholder-card">
+          <span class="card-label">今週の休憩時間</span>
+          <strong>--時間 --分</strong>
+          <span class="card-note">通常タイマーの記録を集計します</span>
+        </article>
+        <article class="placeholder-card">
+          <span class="card-label">学習した日数</span>
+          <strong>--日</strong>
+          <span class="card-note">今週の学習日数</span>
+        </article>
+      </section>
+      <p class="coming-soon">ここに学習状況やグラフなどを順番に追加していきます。</p>
+    </main>
+
+    <nav class="bottom-nav" aria-label="メインメニュー">
+      <button class="nav-item active" type="button" data-tab="home" aria-current="page">
+        <span class="nav-icon">⌂</span><span>ホーム</span>
+      </button>
+      <button class="nav-item" type="button" data-tab="study">
+        <span class="nav-icon">◷</span><span>学習</span>
+      </button>
+      <button class="nav-item" type="button" data-tab="history">
+        <span class="nav-icon">▤</span><span>履歴</span>
+      </button>
+      <button class="nav-item" type="button" data-tab="analytics">
+        <span class="nav-icon">▥</span><span>分析</span>
+      </button>
+      <button class="nav-item" type="button" data-tab="settings">
+        <span class="nav-icon">⚙</span><span>設定</span>
+      </button>
+    </nav>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
